@@ -1,0 +1,67 @@
+[
+  {
+    "id": 0,
+    "slug": "index",
+    "label": "Accueil"
+  },
+  {
+    "id": 17,
+    "slug": "consultant",
+    "label": "Consultant",
+    "title": "Consultant"
+  },
+  {
+    "id": 34,
+    "slug": "formateur",
+    "label": "Formateur-enseignant",
+    "title": "Formateur-enseignant"
+  },
+  {
+    "id": 66,
+    "slug": "concepteur",
+    "label": "Concepteur-rédacteur",
+    "title": "Concepteur-rédacteur"
+  },
+  {
+    "id": 78,
+    "slug": "formation",
+    "label": "Se former à distance à tous types de rédaction",
+    "title": "Se former à distance à tous types de rédaction"
+  },
+  {
+    "id": 216,
+    "slug": "coach",
+    "label": "Coach professionnel certifié",
+    "title": "Coach professionnel certifié"
+  },
+  {
+    "id": 2,
+    "slug": "contact",
+    "label": "Contact",
+    "title": "Contact"
+  },
+  {
+    "id": 88,
+    "slug": "liens",
+    "label": "Mes liens favoris",
+    "title": "Mes liens favoris"
+  },
+  {
+    "id": 156,
+    "slug": "identite",
+    "label": "Carte d’identité",
+    "title": "Carte d’identité"
+  },
+  {
+    "id": 383,
+    "slug": "temoignages",
+    "label": "Témoignages clients",
+    "title": "Témoignages de clients"
+  },
+  {
+    "id": 629,
+    "slug": "videos",
+    "label": "Vidéos-Posts",
+    "title": "Vidéos-Posts"
+  }
+]
