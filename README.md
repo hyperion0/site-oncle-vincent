@@ -1,6 +1,8 @@
 # Vincent Bressac
 
-Static reconstruction of [vincentbressac.com](https://vincentbressac.com/). The French text and media come from the original site. Confirm permission to publish them, including the contact details, before making the repository public.
+The [live site](https://hyperion0.github.io/site-oncle-vincent/) offers two designs. **Nouveau** is the default. **Ancien** shows the original layout. The switch keeps the current URL and saves the choice in local storage under `vb-version` when available.
+
+Edit the new homepage in `content/accueil-moderne.html` and the original in `content/index.html`. Both versions share the other page fragments. The new design uses `public/modern.css`, a generated Loire illustration and locally hosted fonts licensed under the SIL Open Font License. The classic styles live in `public/style.css`.
 
 ## Preview
 

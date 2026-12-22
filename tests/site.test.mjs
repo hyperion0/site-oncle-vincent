@@ -14,7 +14,13 @@ test('routes have unique IDs and names', () => {
 for (const { slug } of pages) {
   test(slug + ' has working local references and valid embeds', () => {
     const html = readFileSync('dist/' + slug + '.html', 'utf8')
-    assert.equal(html.match(/aria-current="page"/g)?.length, 1)
+    for (const id of ['sections', 'links']) {
+      const menu = html.split('id="' + id + '"')[1].split('</nav>')[0]
+      assert.equal(menu.match(/aria-current="page"/g)?.length, 1)
+      assert.ok(menu.includes('href="' + slug + '.html" aria-current="page"'))
+      for (const page of pages) assert.ok(menu.includes('href="' + page.slug + '.html"'))
+    }
+    for (const view of ['old', 'new']) assert.ok(html.includes('data-view="' + view + '"'))
     assert.doesNotMatch(html, /vincentbressac\.com\/|wp-content\//i)
     for (const [, link] of html.matchAll(/(?:href|src)="([^"]*)"/g)) {
       if (/^(https?:|mailto:|tel:|#)/.test(link)) continue
@@ -26,6 +32,17 @@ for (const { slug } of pages) {
     }
   })
 }
+
+test('both homepages and the local design assets are published', () => {
+  const html = readFileSync('dist/index.html', 'utf8')
+  for (const name of ['accueil-moderne', 'index']) {
+    assert.ok(html.includes(readFileSync('content/' + name + '.html', 'utf8').trim()))
+  }
+  const css = readFileSync('dist/modern.css', 'utf8')
+  for (const [, file] of css.matchAll(/url\(([^)]+)\)/g)) {
+    assert.ok(statSync('dist/' + file).size > 0, file)
+  }
+})
 
 test('downloaded media have the expected file signatures', () => {
   const signatures = { jpg: 'ffd8ff', png: '89504e47', pdf: '25504446', mp4: '66747970' }

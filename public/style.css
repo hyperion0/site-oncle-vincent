@@ -1,3 +1,4 @@
+html.old {
 body {
   max-width: 990px;
   margin: auto;
@@ -87,4 +88,5 @@ footer a { color: white; }
   .intro img { max-width: 44%; height: auto; }
   .alignleft { float: none; display: block; margin-inline: auto; }
   .has-background { padding: 1em; }
+}
 }
